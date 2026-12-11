@@ -1,1 +1,1 @@
-# GA4-Demo
+# ga4-gtm-ecommerce-demo
